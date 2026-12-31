@@ -1,0 +1,16 @@
+approach,analyzer,ngram_range,C,cv_macro_f1_mean,cv_macro_f1_std,val_uts_macro_f1
+A_word_tfidf_lr,word,"(1, 1)",100,0.5852,0.0562,0.5107
+A_word_tfidf_lr,word,"(1, 1)",10,0.5813,0.0691,0.5103
+A_word_tfidf_lr,word,"(1, 1)",1,0.5746,0.0505,0.4746
+A_word_tfidf_lr,word,"(1, 2)",100,0.5686,0.0649,0.4565
+A_word_tfidf_lr,word,"(1, 2)",10,0.5608,0.0573,0.4567
+A_word_tfidf_lr,word,"(1, 2)",1,0.56,0.0581,0.4567
+B_char_tfidf_lr,char_wb,"(2, 5)",100,0.5644,0.0551,0.4712
+B_char_tfidf_lr,char_wb,"(3, 5)",10,0.5616,0.0664,0.4942
+B_char_tfidf_lr,char_wb,"(2, 4)",1,0.5612,0.0933,0.4469
+B_char_tfidf_lr,char_wb,"(3, 5)",1,0.5593,0.0696,0.5171
+B_char_tfidf_lr,char_wb,"(3, 5)",100,0.5585,0.0769,0.5349
+B_char_tfidf_lr,char_wb,"(2, 4)",10,0.5577,0.0782,0.5243
+B_char_tfidf_lr,char_wb,"(2, 5)",1,0.5577,0.0811,0.4649
+B_char_tfidf_lr,char_wb,"(2, 5)",10,0.5566,0.075,0.487
+B_char_tfidf_lr,char_wb,"(2, 4)",100,0.5552,0.0659,0.5077

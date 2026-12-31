@@ -1,0 +1,16 @@
+id,text,intent,group_id,source
+f01a,parkiran motor mahasiswa sebelah mana,lokasi_fasilitas,fb001,umpan_balik_log
+f01b,tempat parkir motor buat mahasiswa dimana,lokasi_fasilitas,fb001,variasi_umpan_balik
+f01c,parkiran kampus fast ada di bagian mana,lokasi_fasilitas,fb001,variasi_umpan_balik
+f02a,mau legalisir ijazah berapa lama jadinya,surat_layanan_akademik,fb002,umpan_balik_log
+f02b,legalisir ijazah berapa hari selesai,surat_layanan_akademik,fb002,variasi_umpan_balik
+f02c,cara legalisir ijazah di fakultas,surat_layanan_akademik,fb002,variasi_umpan_balik
+f03a,saya <nama> nim <nim> lupa pw siakad,krs_registrasi,fb003,umpan_balik_log
+f03b,lupa password siakad tidak bisa isi krs,krs_registrasi,fb003,variasi_umpan_balik
+f03c,akun siakad tidak bisa login mau krs,krs_registrasi,fb003,variasi_umpan_balik
+f04a,tempat fotokopi dekat kampus,lokasi_fasilitas,fb004,umpan_balik_log
+f04b,ada tempat fotokopi di area kampus,lokasi_fasilitas,fb004,variasi_umpan_balik
+f04c,fotokopi dan print dimana dekat fakultas,lokasi_fasilitas,fb004,variasi_umpan_balik
+f05a,parkir mobil dosen dimana,lokasi_fasilitas,fb005,umpan_balik_log
+f05b,parkir mobil di kampus sebelah mana,lokasi_fasilitas,fb005,variasi_umpan_balik
+f05c,lahan parkir mobil fakultas dimana,lokasi_fasilitas,fb005,variasi_umpan_balik

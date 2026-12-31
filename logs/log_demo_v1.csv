@@ -1,0 +1,27 @@
+request_id,timestamp_utc,session_id,model_version,status,input_anon,n_chars,pred_intent,confidence,top2_intent,top2_confidence,fallback,response_ms,feedback,corrected_intent
+0d4fff72d9,2026-12-31T07:19:36Z,uji-v1,v1,ok,kapan batas krs semester genap,24,krs_registrasi,0.995,jadwal_akademik,0.003,False,11.43,benar,
+fc95aa0f3c,2026-12-31T07:19:36Z,uji-v1,v1,ok,ukt bisa dicicil 3x tidak min,27,biaya_ukt,0.959,sapaan_lainnya,0.03,False,0.71,benar,
+a71e7e2fc4,2026-12-31T07:19:36Z,uji-v1,v1,invalid,,0,,,,,False,0.01,,
+e9d4e25c76,2026-12-31T07:19:36Z,uji-v1,v1,invalid,,4,,,,,False,0.01,,
+2fbeed6d9b,2026-12-31T07:19:36Z,uji-v1,v1,invalid,,3,,,,,False,0.02,,
+66161ebca3,2026-12-31T07:19:36Z,uji-v1,v1,invalid,,4,,,,,False,0.01,,
+40f5d7a2ef,2026-12-31T07:19:36Z,uji-v1,v1,fallback,parkiran motor mahasiswa sebelah mana,37,lokasi_fasilitas,0.548,beasiswa,0.166,True,0.5,salah,lokasi_fasilitas
+89c7f364c1,2026-12-31T07:19:36Z,uji-v1,v1,fallback,mau legalisir ijazah berapa lama jadinya,37,surat_layanan_akademik,0.229,krs_registrasi,0.176,True,0.48,salah,surat_layanan_akademik
+f82be26621,2026-12-31T07:19:36Z,uji-v1,v1,fallback,saya <nama> nim <nim> lupa pw siakad,43,surat_layanan_akademik,0.358,krs_registrasi,0.202,True,0.47,salah,krs_registrasi
+98e6df69ed,2026-12-31T07:19:36Z,uji-v1,v1,ok,nomor admin prodi <phone> tidak aktif ya,43,kontak_prodi_dosen,0.978,sapaan_lainnya,0.006,False,0.47,benar,
+cc494ebb7b,2026-12-31T07:19:36Z,uji-v1,v1,ok,wifi kampus tidak konek konek,26,lokasi_fasilitas,0.988,sapaan_lainnya,0.005,False,0.43,benar,
+3cb533df37,2026-12-31T07:19:36Z,uji-v1,v1,ok,jadwal sidang tugas akhir bulan depan,28,skripsi_ta,0.992,jadwal_akademik,0.005,False,0.45,benar,
+a3fd2838b0,2026-12-31T07:19:36Z,uji-v1,v1,ok,beasiswa kip kuliah untuk angkatan 23 masih buka,47,beasiswa,0.998,lokasi_fasilitas,0.001,False,0.46,benar,
+e816a3da6c,2026-12-31T07:19:36Z,uji-v1,v1,ok,magang msib bisa konversi sks,30,kkn_pkl,0.969,krs_registrasi,0.013,False,0.46,benar,
+8222d01d1c,2026-12-31T07:19:36Z,uji-v1,v1,ok,surat aktif kuliah buat bpjs,28,surat_layanan_akademik,0.993,kkn_pkl,0.002,False,0.44,benar,
+ee5af5eabd,2026-12-31T07:19:36Z,uji-v1,v1,ok,om swastiastu,13,sapaan_lainnya,0.967,lokasi_fasilitas,0.004,False,0.44,benar,
+12c1f238b0,2026-12-31T07:19:36Z,uji-v1,v1,ok,libur nyepi kuliah libur berapa hari,33,jadwal_akademik,0.807,sapaan_lainnya,0.059,False,0.44,benar,
+8f96b914f6,2026-12-31T07:19:36Z,uji-v1,v1,ok,tempat fotokopi dekat kampus,28,sapaan_lainnya,0.694,lokasi_fasilitas,0.153,False,0.43,salah,lokasi_fasilitas
+794a1d7908,2026-12-31T07:19:36Z,uji-v1,v1,ok,legalisasi transkrip bisa online,33,surat_layanan_akademik,0.862,krs_registrasi,0.046,False,0.43,benar,
+ef05db071b,2026-12-31T07:19:36Z,uji-v1,v1,fallback,parkir mobil dosen dimana,25,kontak_prodi_dosen,0.594,skripsi_ta,0.263,True,0.45,salah,lokasi_fasilitas
+9d4f261caa,2026-12-31T07:19:36Z,uji-v1,v1,ok,telat bayar ukt kena denda,25,biaya_ukt,0.998,sapaan_lainnya,0.001,False,0.46,benar,
+038a9b4cb4,2026-12-31T07:19:36Z,uji-v1,v1,ok,dosen pembimbing saya susah dihubungi bagaimana,29,kontak_prodi_dosen,0.612,skripsi_ta,0.349,False,0.43,benar,
+7f2e1244ae,2026-12-31T07:19:36Z,uji-v1,v1,ok,pengumuman kkn kapan keluar,25,kkn_pkl,0.865,jadwal_akademik,0.033,False,0.45,benar,
+a6099886b9,2026-12-31T07:19:36Z,uji-v1,v1,ok,terima kasih infonya bot,19,sapaan_lainnya,0.998,lokasi_fasilitas,0.0,False,0.43,benar,
+3018283816,2026-12-31T07:19:36Z,uji-v1,v1,ok,cetak ulang ktm yang hilang,25,surat_layanan_akademik,0.962,sapaan_lainnya,0.014,False,0.47,benar,
+e63aa993b8,2026-12-31T07:19:36Z,uji-v1,v1,invalid,,320,,,,,False,0.01,,

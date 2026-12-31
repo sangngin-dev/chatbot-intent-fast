@@ -1,0 +1,8 @@
+input,label,sumber,penyebab,v1_pred,v1_conf,v1_status,v1_hasil,v2_pred,v2_conf,v2_status,v2_hasil
+Apakah ada tempat parkir untuk mahasiswa?,lokasi_fasilitas,test UTS,"Sub-topik tidak ada di train: kata 'parkir' OOV, model menebak dari sisa kata umum.",beasiswa,0.256,fallback,fallback,lokasi_fasilitas,0.741,ok,benar
+biaya legalisir ijazah ada gak,surat_layanan_akademik,test UTS,Bias kata kunci: 'biaya' kuat ke biaya_ukt; 'legalisir' OOV.,biaya_ukt,0.351,fallback,fallback,surat_layanan_akademik,0.824,ok,benar
+mau legalisir ijazah buat daftar kerja,surat_layanan_akademik,test UTS,'legalisir' OOV; kata 'kerja' mendorong ke kkn_pkl (magang/kerja).,kkn_pkl,0.321,fallback,fallback,surat_layanan_akademik,0.906,ok,benar
+cukup sekian,sapaan_lainnya,test UTS,"Kalimat penutup tanpa kata kunci domain; 2 kata saja, keduanya jarang di train.",skripsi_ta,0.377,fallback,fallback,skripsi_ta,0.357,fallback,fallback
+tempat fotokopi dekat kampus,lokasi_fasilitas,log demo v1,"Salah dengan confidence 0,69 sehingga lolos fallback; fasilitas umum belum terwakili data.",sapaan_lainnya,0.694,ok,salah,lokasi_fasilitas,0.982,ok,benar
+sy Komang Ayu NIM 2313231099 lupa pw siakad,krs_registrasi,log demo v1,Singkatan 'pw' belum ada di kamus; placeholder <nama>/<nim> condong ke surat_layanan_akademik.,surat_layanan_akademik,0.358,fallback,fallback,krs_registrasi,0.953,ok,benar
+dosen pa belum acc krs saya gmn,krs_registrasi,uji baru,Dua intent dalam satu kalimat: 'dosen pa' (kontak) vs 'krs' (registrasi).,kontak_prodi_dosen,0.714,ok,salah,kontak_prodi_dosen,0.722,ok,salah

@@ -1,0 +1,251 @@
+id,text,text_clean,intent,group_id,source,split
+r0001,dosen wali saya siapa ya,dosen wali saya siapa ya,kontak_prodi_dosen,g045,parafrase,train
+r0004,max sks yg bisa diambil brp?,maksimal sks yang bisa diambil berapa,krs_registrasi,g010,parafrase,train
+r0005,Apakah jumlah SKS maksimal tergantung IPK?,apakah jumlah sks maksimal tergantung ipk,krs_registrasi,g010,parafrase,train
+r0006,Mohon info tenggat pengisian Kartu Rencana Studi,mohon info tenggat pengisian kartu rencana studi,krs_registrasi,g007,parafrase,train
+r0007,syarat sidang skripsi apa?,syarat sidang skripsi apa,skripsi_ta,g028,parafrase,train
+r0008,pak sy Made Wirawan NIM 2301020077 mau minta surat aktif kuliah,pak saya <nama> nim <nim> mau minta surat aktif kuliah,surat_layanan_akademik,g065,simulasi_chat,train
+r0009,Bagaimana format laporan KKN atau PKL?,bagaimana format laporan kkn atau pkl,kkn_pkl,g036,seed,train
+r0017,ukt terakhir dibayar tgl brp,ukt terakhir dibayar tanggal berapa,biaya_ukt,g014,parafrase,train
+r0019,surat izin penelitian minta dimana?,surat izin penelitian minta dimana,surat_layanan_akademik,g042,parafrase,train
+r0020,butuh surat buat magang ke perusahaan,butuh surat buat magang ke perusahaan,kkn_pkl,g034,parafrase,train
+r0021,"min akun siakad sy NIM 2301020045 gk bisa login buat krs, tolong dicek",min akun siakad saya nim <nim> tidak bisa login buat krs tolong dicek,krs_registrasi,g062,simulasi_chat,train
+r0022,beasiswa akademik udah dibuka blm,beasiswa akademik sudah dibuka belum,beasiswa,g021,parafrase,train
+r0023,Mohon informasi jadwal ujian tengah semester,mohon informasi jadwal ujian tengah semester,jadwal_akademik,g003,parafrase,train
+r0025,maksudnya gimana,maksudnya bagaimana,sapaan_lainnya,g060,parafrase,train
+r0026,kontak admin prodi if dong,kontak admin prodi informatika dong,kontak_prodi_dosen,g043,parafrase,train
+r0027,Kapan perkuliahan semester ganjil dimulai?,kapan perkuliahan semester ganjil dimulai,jadwal_akademik,g001,seed,train
+r0028,telat bayar ukt apa ga bisa krs?,telat bayar ukt apa tidak bisa krs,biaya_ukt,g018,parafrase,train
+r0029,kak jadwal uts udh keluar blm? cek di https://fast.uhnsugriwa.ac.id kah,kak jadwal uts sudah keluar belum cek di <url> kah,jadwal_akademik,g061,simulasi_chat,train
+r0030,libur semester mulai tanggal berapa?,libur semester mulai tanggal berapa,jadwal_akademik,g005,parafrase,train
+r0031,Bagaimana cara mengecek jadwal kelas saya?,bagaimana cara mengecek jadwal kelas saya,jadwal_akademik,g006,parafrase,train
+r0034,alamat fakultas sains dan teknologi,alamat fakultas sains dan teknologi,lokasi_fasilitas,g049,parafrase,train
+r0036,Bagaimana cara membayar UKT melalui bank?,bagaimana cara membayar ukt melalui bank,biaya_ukt,g015,seed,train
+r0037,Beasiswa apa saja yang tersedia untuk mahasiswa FAST?,beasiswa apa saja yang tersedia untuk mahasiswa fast,beasiswa,g019,seed,train
+r0038,cuti akd prosedurnya,cuti akademik prosedurnya,surat_layanan_akademik,g039,parafrase,train
+r0041,srt izin riset ke instansi gmn,surat izin riset ke instansi bagaimana,surat_layanan_akademik,g042,parafrase,train
+r0042,info beasiswa dong kak,info beasiswa dong kak,beasiswa,g019,parafrase,train
+r0043,lokasi perpustakaan uhn,lokasi perpustakaan uhn,lokasi_fasilitas,g051,parafrase,train
+r0044,"Selamat siang, admin",selamat siang admin,sapaan_lainnya,g055,parafrase,train
+r0046,jadwal kuliah per matkul liat dimana,jadwal kuliah per mata kuliah liat dimana,jadwal_akademik,g006,parafrase,train
+r0048,hasil seleksi beasiswa kpn keluar,hasil seleksi beasiswa kapan keluar,beasiswa,g024,parafrase,train
+r0049,boleh ambil berapa sks ya,boleh ambil berapa sks ya,krs_registrasi,g010,parafrase,train
+r0050,Di mana saya bisa melihat jadwal kuliah per mata kuliah?,di mana saya bisa melihat jadwal kuliah per mata kuliah,jadwal_akademik,g006,seed,train
+r0051,kirim berkas beasiswa lewat apa,kirim berkas beasiswa lewat apa,beasiswa,g023,parafrase,train
+r0052,cara ajukan cuti kuliah gmn?,cara ajukan cuti kuliah bagaimana,surat_layanan_akademik,g039,parafrase,train
+r0053,Kapan jadwal UTS semester ini?,kapan jadwal uts semester ini,jadwal_akademik,g003,seed,train
+r0054,cek plagiasi skripsi dimana,cek plagiasi skripsi dimana,skripsi_ta,g030,parafrase,train
+r0055,Bagaimana cara mengunggah berkas beasiswa?,bagaimana cara mengunggah berkas beasiswa,beasiswa,g023,seed,train
+r0056,format laporan pkl gimana?,format laporan pkl bagaimana,kkn_pkl,g036,parafrase,train
+r0057,mau minta penyesuaian ukt prosedurnya apa,mau minta penyesuaian ukt prosedurnya apa,biaya_ukt,g017,parafrase,train
+r0058,kapn kulah semster ganjil di mulai,kapan kuliah semester ganjil di mulai,jadwal_akademik,g001,parafrase,train
+r0061,bikin ktm baru ke bagian apa,bikin ktm baru ke bagian apa,surat_layanan_akademik,g041,parafrase,train
+r0062,makasih bnyk min 😊😊,terima kasih banyak min,sapaan_lainnya,g070,simulasi_chat,train
+r0063,template ta fast,template tugas akhir fast,skripsi_ta,g029,parafrase,train
+r0068,fitur bot ini apa,fitur bot ini apa,sapaan_lainnya,g057,parafrase,train
+r0069,Mohon info tanggal awal perkuliahan semester ganjil,mohon info tanggal awal perkuliahan semester ganjil,jadwal_akademik,g001,parafrase,train
+r0073,Bagaimana prosedur pendaftaran ujian skripsi?,bagaimana prosedur pendaftaran ujian skripsi,skripsi_ta,g028,parafrase,train
+r0074,Apakah ada masa perubahan KRS?,apakah ada masa perubahan krs,krs_registrasi,g011,parafrase,train
+r0075,Prosedur pembuatan surat permohonan izin penelitian?,prosedur pembuatan surat permohonan izin penelitian,surat_layanan_akademik,g042,parafrase,train
+r0076,email resmi fakultas sains dan teknologi,email resmi fakultas sains dan teknologi,kontak_prodi_dosen,g047,parafrase,train
+r0077,Bisa dijelaskan ulang?,bisa dijelaskan ulang,sapaan_lainnya,g060,parafrase,train
+r0078,Kapan batas pembayaran UKT semester ini?,kapan batas pembayaran ukt semester ini,biaya_ukt,g014,seed,train
+r0079,kontak dosen PA gimana?,kontak dosen pembimbing akademik bagaimana,kontak_prodi_dosen,g045,parafrase,train
+r0083,boleh ambil skripsi kalau sks blm cukup?,boleh ambil skripsi kalau sks belum cukup,skripsi_ta,g025,parafrase,train
+r0084,gedung kuliah informatika yg mana,gedung kuliah informatika yang mana,lokasi_fasilitas,g053,parafrase,train
+r0085,jawabannya ga nyambung,jawabannya tidak nyambung,sapaan_lainnya,g060,parafrase,train
+r0087,Di mana ruang kelas IF23B semester ini?,di mana ruang kelas if23b semester ini,lokasi_fasilitas,g053,seed,train
+r0089,butuh surat buat ambil data penelitian,butuh surat buat ambil data penelitian,surat_layanan_akademik,g042,parafrase,train
+r0090,pilihan beasiswa buat mhs informatika,pilihan beasiswa buat mahasiswa informatika,beasiswa,g019,parafrase,train
+r0091,ujian tengah semester tanggal brp ya,ujian tengah semester tanggal berapa ya,jadwal_akademik,g003,parafrase,train
+r0092,Bagaimana prosedur registrasi ulang mahasiswa lama?,bagaimana prosedur registrasi ulang mahasiswa lama,krs_registrasi,g012,seed,train
+r0093,pengumuman beasiswa udh ada?,pengumuman beasiswa sudah ada,beasiswa,g024,parafrase,train
+r0096,batas turnitin skripsi brp persen?,batas turnitin skripsi berapa persen,skripsi_ta,g030,parafrase,train
+r0097,ini bot ya?,ini bot ya,sapaan_lainnya,g057,parafrase,train
+r0098,makasih ya,terima kasih ya,sapaan_lainnya,g056,parafrase,train
+r0100,Bagaimana cara mengajukan surat izin penelitian untuk skripsi?,bagaimana cara mengajukan surat izin penelitian untuk skripsi,surat_layanan_akademik,g042,seed,train
+r0102,kkn tahun ini di bangli lagi kah? info @admin_fast,kkn tahun ini di bangli lagi kah info <mention>,kkn_pkl,g069,simulasi_chat,train
+r0103,instagram fakultas apa?,instagram fakultas apa,kontak_prodi_dosen,g048,parafrase,train
+r0104,Bagaimana cara mengubah KRS yang sudah disetujui?,bagaimana cara mengubah krs yang sudah disetujui,krs_registrasi,g011,seed,train
+r0105,bayar ukt paling lambat kapan?,bayar ukt paling lambat kapan,biaya_ukt,g014,parafrase,train
+r0107,surel fakultas buat kirim berkas,surel fakultas buat kirim berkas,kontak_prodi_dosen,g047,parafrase,train
+r0110,ada beasiswa apa aja di fakultas?,ada beasiswa apa aja di fakultas,beasiswa,g019,parafrase,train
+r0111,uts nya kapan sih mulainya,uts nya kapan sih mulainya,jadwal_akademik,g003,parafrase,train
+r0113,Kapan libur semester dimulai?,kapan libur semester dimulai,jadwal_akademik,g005,seed,train
+r0115,"Terima kasih banyak, sangat membantu",terima kasih banyak sangat membantu,sapaan_lainnya,g056,parafrase,train
+r0116,info fakultas diupdate dimana,info fakultas diupdate dimana,kontak_prodi_dosen,g048,parafrase,train
+r0117,Mohon informasi kontak sekretariat program studi,mohon informasi kontak sekretariat program studi,kontak_prodi_dosen,g043,parafrase,train
+r0119,syarat ajukan judul skripsi apa aja?,syarat ajukan judul skripsi apa aja,skripsi_ta,g025,parafrase,train
+r0120,sidang skripsi daftar ke siapa,sidang skripsi daftar ke siapa,skripsi_ta,g028,parafrase,train
+r0121,ktm rusak bisa diganti ga,ktm rusak bisa diganti tidak,surat_layanan_akademik,g041,parafrase,train
+r0122,regis ulang mhs lama syaratnya apa aja,registrasi ulang mahasiswa lama syaratnya apa aja,krs_registrasi,g012,parafrase,train
+r0123,wifi fast gak konek gmn,wifi fast tidak konek bagaimana,lokasi_fasilitas,g052,parafrase,train
+r0125,"Halo, selamat pagi",halo selamat pagi,sapaan_lainnya,g055,seed,train
+r0126,suksma,suksma,sapaan_lainnya,g056,parafrase,train
+r0127,mau kirim email ke fast alamatnya apa,mau kirim email ke fast alamatnya apa,kontak_prodi_dosen,g047,parafrase,train
+r0129,Kapan pendaftaran KKN dibuka?,kapan pendaftaran kkn dibuka,kkn_pkl,g031,seed,train
+r0130,pengajuan cuti kuliah kapan batasnya,pengajuan cuti kuliah kapan batasnya,surat_layanan_akademik,g039,parafrase,train
+r0131,Di mana melihat daftar penerima beasiswa?,di mana melihat daftar penerima beasiswa,beasiswa,g024,parafrase,train
+r0132,fakultas sains tek di jalan apa,fakultas sains tek di jalan apa,lokasi_fasilitas,g049,parafrase,train
+r0133,Kapan batas akhir pengisian KRS?,kapan batas akhir pengisian krs,krs_registrasi,g007,seed,train
+r0134,email fakultas apa?,email fakultas apa,kontak_prodi_dosen,g047,parafrase,train
+r0135,Di mana saya bisa mendapatkan template atau pedoman penulisan skripsi?,di mana saya bisa mendapatkan template atau pedoman penulisan skripsi,skripsi_ta,g029,seed,train
+r0136,kkn buka pendaftaran kpn min,kkn buka pendaftaran kapan min,kkn_pkl,g031,parafrase,train
+r0138,batas sks per semester berapa,batas sks per semester berapa,krs_registrasi,g010,parafrase,train
+r0139,Mohon daftar beasiswa yang bisa diikuti mahasiswa,mohon daftar beasiswa yang bisa diikuti mahasiswa,beasiswa,g019,parafrase,train
+r0145,Di mana saya bisa mengikuti pengumuman fakultas?,di mana saya bisa mengikuti pengumuman fakultas,kontak_prodi_dosen,g048,parafrase,train
+r0146,belum bayar ukt bisa krs ga,belum bayar ukt bisa krs tidak,biaya_ukt,g018,parafrase,train
+r0147,Tenggat pembayaran UKT semester ganjil tanggal berapa?,tenggat pembayaran ukt semester ganjil tanggal berapa,biaya_ukt,g014,parafrase,train
+r0148,WIFI KAMPUS GA KONEK DARI TADI,wifi kampus tidak konek dari tadi,lokasi_fasilitas,g068,simulasi_chat,train
+r0151,Bagaimana cara mendapatkan surat pengantar PKL?,bagaimana cara mendapatkan surat pengantar pkl,kkn_pkl,g034,seed,train
+r0153,durasi praktik kerja lapangan berapa lama,durasi praktik kerja lapangan berapa lama,kkn_pkl,g035,parafrase,train
+r0154,langkah pembayaran ukt online,langkah pembayaran ukt online,biaya_ukt,g015,parafrase,train
+r0155,Bagaimana prosedur cek similarity naskah skripsi?,bagaimana prosedur cek similarity naskah skripsi,skripsi_ta,g030,parafrase,train
+r0156,Berapa SKS minimal untuk mengambil skripsi?,berapa sks minimal untuk mengambil skripsi,skripsi_ta,g025,parafrase,train
+r0157,perpus buka sabtu ga,perpustakaan buka sabtu tidak,lokasi_fasilitas,g051,parafrase,train
+r0159,Apa syarat registrasi ulang semester ini?,apa syarat registrasi ulang semester ini,krs_registrasi,g012,parafrase,train
+r0160,Mohon info jadwal seleksi beasiswa prestasi,mohon info jadwal seleksi beasiswa prestasi,beasiswa,g021,parafrase,train
+r0161,Bagaimana cara mengajukan penurunan golongan UKT?,bagaimana cara mengajukan penurunan golongan ukt,biaya_ukt,g017,seed,train
+r0162,cek lolos beasiswa dimana,cek lolos beasiswa dimana,beasiswa,g024,parafrase,train
+r0163,Di mana lokasi kampus Fakultas Sains dan Teknologi?,di mana lokasi kampus fakultas sains dan teknologi,lokasi_fasilitas,g049,seed,train
+r0164,cara ajukan banding ukt gmn,cara ajukan banding ukt bagaimana,biaya_ukt,g017,parafrase,train
+r0165,berkas beasiswa sy kirim ke email budi.santoso99@gmail.com blm dibalas,berkas beasiswa saya kirim ke email <email> belum dibalas,beasiswa,g064,simulasi_chat,train
+r0166,daftar ulang smt baru gmn,daftar ulang semester baru bagaimana,krs_registrasi,g012,parafrase,train
+r0168,batas isi krs sampe kapan?,batas isi krs sampe kapan,krs_registrasi,g007,parafrase,train
+r0169,Apa syarat untuk mengajukan judul skripsi?,apa syarat untuk mengajukan judul skripsi,skripsi_ta,g025,seed,train
+r0170,pendaftaran beasiswa kpn dibuka min,pendaftaran beasiswa kapan dibuka min,beasiswa,g021,parafrase,train
+r0171,her registrasi caranya gimana?,her registrasi caranya bagaimana,krs_registrasi,g012,parafrase,train
+r0172,buku panduan ta bisa didownload dimana,buku panduan tugas akhir bisa didownload dimana,skripsi_ta,g029,parafrase,train
+r0173,mbkm magang bisa konversi sks ga,mbkm magang bisa konversi sks tidak,kkn_pkl,g035,parafrase,train
+r0174,surat izin pkl diurus ke bagian apa,surat izin pkl diurus ke bagian apa,kkn_pkl,g034,parafrase,train
+r0175,perpus dimana?,perpustakaan dimana,lokasi_fasilitas,g051,parafrase,train
+r0176,daftar kkn kapan?,daftar kkn kapan,kkn_pkl,g031,parafrase,train
+r0177,kapan bisa daftar beasiswa ipk tinggi,kapan bisa daftar beasiswa ipk tinggi,beasiswa,g021,parafrase,train
+r0178,mau ajuin judul ta syaratnya apa,mau ajuin judul tugas akhir syaratnya apa,skripsi_ta,g025,parafrase,train
+r0179,Prosedur permohonan surat keterangan masih kuliah?,prosedur permohonan surat keterangan masih kuliah,surat_layanan_akademik,g037,parafrase,train
+r0180,cara byr ukt via m-banking gmn,cara bayar ukt via m-banking bagaimana,biaya_ukt,g015,parafrase,train
+r0182,ruang kls matkul nlp dmn,ruang kelas mata kuliah nlp dimana,lokasi_fasilitas,g053,parafrase,train
+r0184,"kak sy udh transfer ukt tp blm masuk, bukti sy kirim ke 081234567890 ya",kak saya sudah transfer ukt tapi belum masuk bukti saya kirim ke <phone> ya,biaya_ukt,g063,simulasi_chat,train
+r0185,medsos resmi prodi informatika,media sosial resmi prodi informatika,kontak_prodi_dosen,g048,parafrase,train
+r0186,Mohon info jadwal pendaftaran Kuliah Kerja Nyata,mohon info jadwal pendaftaran kuliah kerja nyata,kkn_pkl,g031,parafrase,train
+r0188,akses internet kampus pakai akun apa,akses internet kampus pakai akun apa,lokasi_fasilitas,g052,parafrase,train
+r0190,mau ketemu dosen pa buat ttd krs,mau ketemu dosen pembimbing akademik buat tanda tangan krs,kontak_prodi_dosen,g045,parafrase,train
+r0192,deadline krs kpn min,deadline krs kapan min,krs_registrasi,g007,parafrase,train
+r0194,Di mana perpustakaan kampus dan jam bukanya?,di mana perpustakaan kampus dan jam bukanya,lokasi_fasilitas,g051,seed,train
+r0195,kkn smt ini kapan daftarnya,kkn semester ini kapan daftarnya,kkn_pkl,g031,parafrase,train
+r0196,pagi kak,pagi kak,sapaan_lainnya,g055,parafrase,train
+r0197,beasiswa yg dibuka sekarang apa aja,beasiswa yang dibuka sekarang apa aja,beasiswa,g019,parafrase,train
+r0198,turnitin lewat perpustakaan ya?,turnitin lewat perpustakaan ya,skripsi_ta,g030,parafrase,train
+r0199,om swastiastu,om swastiastu,sapaan_lainnya,g055,parafrase,train
+r0200,cara cetak ulang ktm,cara cetak ulang ktm,surat_layanan_akademik,g041,parafrase,train
+r0203,!!! sempro bulan ini kapan ??? 🙏🙏,seminar proposal bulan ini kapan,skripsi_ta,g067,simulasi_chat,train
+r0204,oke makasih kak,oke terima kasih kak,sapaan_lainnya,g056,parafrase,train
+r0206,berkas buat sidang ta apa aja,berkas buat sidang tugas akhir apa aja,skripsi_ta,g028,parafrase,train
+r0208,persyaratan dokumen beasiswa apa aja,persyaratan dokumen beasiswa apa aja,beasiswa,g023,parafrase,train
+r0210,surat pengantar magang minta dimana?,surat pengantar magang minta dimana,kkn_pkl,g034,parafrase,train
+r0213,kpn mulai kuliah smt ganjil,kapan mulai kuliah semester ganjil,jadwal_akademik,g001,parafrase,train
+r0214,Berapa lama durasi PKL dan berapa SKS?,berapa lama durasi pkl dan berapa sks,kkn_pkl,g035,seed,train
+r0216,minta surat ket aktif kuliah dimana,minta surat keterangan aktif kuliah dimana,surat_layanan_akademik,g037,parafrase,train
+r0217,surat aktif kuliah buat beasiswa urus kemana,surat aktif kuliah buat beasiswa urus kemana,surat_layanan_akademik,g037,parafrase,train
+r0218,kpn libur smt,kapan libur semester,jadwal_akademik,g005,parafrase,train
+r0219,Kapan pendaftaran beasiswa prestasi dibuka?,kapan pendaftaran beasiswa prestasi dibuka,beasiswa,g021,seed,train
+r0220,Lokasi gedung FAST UHN Sugriwa di mana?,lokasi gedung fast uhn sugriwa di mana,lokasi_fasilitas,g049,parafrase,train
+r0226,Apa saja yang bisa ditanyakan ke chatbot ini?,apa saja yang bisa ditanyakan ke chatbot ini,sapaan_lainnya,g057,parafrase,train
+r0227,libur semster brp minggu,libur semester berapa minggu,jadwal_akademik,g005,parafrase,train
+r0228,batas byr ukt smt ini,batas bayar ukt semester ini,biaya_ukt,g014,parafrase,train
+r0229,ruang kuliah informatika dimana,ruang kuliah informatika dimana,lokasi_fasilitas,g053,parafrase,train
+r0230,kalau tidak bayar ukt akibatnya apa,kalau tidak bayar ukt akibatnya apa,biaya_ukt,g018,parafrase,train
+r0231,Apakah cuti akademik tetap bayar UKT?,apakah cuti akademik tetap bayar ukt,surat_layanan_akademik,g039,parafrase,train
+r0233,upload berkas beasiswa dimana?,upload berkas beasiswa dimana,beasiswa,g023,parafrase,train
+r0234,pendaftaran kkn udah dibuka belum,pendaftaran kkn sudah dibuka belum,kkn_pkl,g031,parafrase,train
+r0235,bukan itu yg saya tanya,bukan itu yang saya tanya,sapaan_lainnya,g060,parafrase,train
+r0238,batal tambah matkul krs kapan,batal tambah mata kuliah krs kapan,krs_registrasi,g011,parafrase,train
+r0239,Apakah fakultas punya akun media sosial resmi?,apakah fakultas punya akun media sosial resmi,kontak_prodi_dosen,g048,seed,train
+r0240,bayar ukt lewat bank apa aja?,bayar ukt lewat bank apa aja,biaya_ukt,g015,parafrase,train
+r0242,registrasi ulang kapan dibuka,registrasi ulang kapan dibuka,krs_registrasi,g012,parafrase,train
+r0245,jadwal perkuliahan bisa dicek lewat siakad?,jadwal perkuliahan bisa dicek lewat siakad,jadwal_akademik,g006,parafrase,train
+r0246,liburan kuliah sampe kapan ya,liburan kuliah sampe kapan ya,jadwal_akademik,g005,parafrase,train
+r0247,format skripsi informatika minta dong,format skripsi informatika minta dong,skripsi_ta,g029,parafrase,train
+r0248,beasiswa diumumin kapan ya,beasiswa diumumin kapan ya,beasiswa,g024,parafrase,train
+r0249,jam buka perpustakaan,jam buka perpustakaan,lokasi_fasilitas,g051,parafrase,train
+r0252,Bagaimana prosedur pengajuan cuti akademik?,bagaimana prosedur pengajuan cuti akademik,surat_layanan_akademik,g039,seed,train
+r0253,srt ket aktif kul brp hari jadi,surat keterangan aktif kuliah berapa hari jadi,surat_layanan_akademik,g037,parafrase,train
+r0256,Saya tidak mengerti jawabannya,saya tidak mengerti jawabannya,sapaan_lainnya,g060,seed,train
+r0258,"Saya kehilangan KTM, bagaimana cara membuat yang baru?",saya kehilangan ktm bagaimana cara membuat yang baru,surat_layanan_akademik,g041,seed,train
+r0259,ig resmi fast apa ya,instagram resmi fast apa ya,kontak_prodi_dosen,g048,parafrase,train
+r0260,kampus fast dimana?,kampus fast dimana,lokasi_fasilitas,g049,parafrase,train
+r0261,similarity maksimal ta berapa,similarity maksimal tugas akhir berapa,skripsi_ta,g030,parafrase,train
+r0262,terakhir isi krs kapan sih,terakhir isi krs kapan sih,krs_registrasi,g007,parafrase,train
+r0264,magang dihitung brp sks,magang dihitung berapa sks,kkn_pkl,g035,parafrase,train
+r0265,nomor admin prodi informatika berapa?,nomor admin prodi informatika berapa,kontak_prodi_dosen,g043,parafrase,train
+r0266,thx min,terima kasih min,sapaan_lainnya,g056,parafrase,train
+r0267,semester baru kuliahnya mulai kapan kak,semester baru kuliahnya mulai kapan kak,jadwal_akademik,g001,parafrase,train
+r0268,hubungi prodi lewat apa ya,hubungi prodi lewat apa ya,kontak_prodi_dosen,g043,parafrase,train
+r0269,ini chatbot fakultas?,ini chatbot fakultas,sapaan_lainnya,g057,parafrase,train
+r0270,pengajuan turun ukt kapan dibuka,pengajuan turun ukt kapan dibuka,biaya_ukt,g017,parafrase,train
+r0272,hai min,hai min,sapaan_lainnya,g055,parafrase,train
+r0273,Kapan batas pengumpulan laporan PKL?,kapan batas pengumpulan laporan pkl,kkn_pkl,g036,parafrase,train
+r0274,Apakah ada template skripsi resmi fakultas?,apakah ada template skripsi resmi fakultas,skripsi_ta,g029,parafrase,train
+r0275,ukt kemahalan bisa diturunin ga,ukt kemahalan bisa diturunin tidak,biaya_ukt,g017,parafrase,train
+r0276,pedoman laporan kkn minta dong,pedoman laporan kkn minta dong,kkn_pkl,g036,parafrase,train
+r0277,krs udah di acc mau diganti bisa?,krs sudah di disetujui mau diganti bisa,krs_registrasi,g011,parafrase,train
+r0279,jadwal matkul semester ini udah ada belum?,jadwal mata kuliah semester ini sudah ada belum,jadwal_akademik,g006,parafrase,train
+r0280,Cara mengetahui dosen pembimbing akademik?,cara mengetahui dosen pembimbing akademik,kontak_prodi_dosen,g045,parafrase,train
+r0281,srt pengantar pkl gmn caranya,surat pengantar pkl bagaimana caranya,kkn_pkl,g034,parafrase,train
+r0282,kamu bisa bantu apa aja,kamu bisa bantu apa aja,sapaan_lainnya,g057,parafrase,train
+r0283,Berapa lama libur antar semester?,berapa lama libur antar semester,jadwal_akademik,g005,parafrase,train
+r0285,mau cuti 1 semester syaratnya apa,mau cuti 1 semester syaratnya apa,surat_layanan_akademik,g039,parafrase,train
+r0287,Apa saja syarat mendaftar sidang skripsi?,apa saja syarat mendaftar sidang skripsi,skripsi_ta,g028,seed,train
+r0289,Kapan pengumuman penerima beasiswa?,kapan pengumuman penerima beasiswa,beasiswa,g024,seed,train
+r0290,cara revisi krs gmn,cara revisi krs bagaimana,krs_registrasi,g011,parafrase,train
+r0291,Berkas apa saja yang diperlukan untuk beasiswa?,berkas apa saja yang diperlukan untuk beasiswa,beasiswa,g023,parafrase,train
+r0294,mau ganti matkul di krs masih bisa ga,mau ganti mata kuliah di krs masih bisa tidak,krs_registrasi,g011,parafrase,train
+r0295,jdwl uts kpn min,jadwal uts kapan min,jadwal_akademik,g003,parafrase,train
+r0297,krs ditutup tanggal brp ya,krs ditutup tanggal berapa ya,krs_registrasi,g007,parafrase,train
+r0299,wifi kampus ada ga?,wifi kampus ada tidak,lokasi_fasilitas,g052,parafrase,train
+r0300,Bagaimana cara mengurus surat keterangan aktif kuliah?,bagaimana cara mengurus surat keterangan aktif kuliah,surat_layanan_akademik,g037,seed,train
+r0301,Mohon info alamat surel Fakultas Sains dan Teknologi,mohon info alamat surel fakultas sains dan teknologi,kontak_prodi_dosen,g047,parafrase,train
+r0302,Kamu ini siapa?,kamu ini siapa,sapaan_lainnya,g057,seed,train
+r0304,Apakah magang bisa dikonversi ke SKS?,apakah magang bisa dikonversi ke sks,kkn_pkl,g035,parafrase,train
+r0305,template laporan kkn ada ga,template laporan kkn ada tidak,kkn_pkl,g036,parafrase,train
+r0308,surat penelitian berapa hari jadinya,surat penelitian berapa hari jadinya,surat_layanan_akademik,g042,parafrase,train
+r0311,Bagaimana cara meminjam buku di perpustakaan?,bagaimana cara meminjam buku di perpustakaan,lokasi_fasilitas,g051,parafrase,train
+r0312,dpa saya siapa cek dimana,dosen pembimbing akademik saya siapa cek dimana,kontak_prodi_dosen,g045,parafrase,train
+r0313,Prosedur pembuatan surat permohonan PKL ke instansi?,prosedur pembuatan surat permohonan pkl ke instansi,kkn_pkl,g034,parafrase,train
+r0316,cara buat surat aktif kuliah gmn?,cara buat surat aktif kuliah bagaimana,surat_layanan_akademik,g037,parafrase,train
+r0318,Bagaimana cara terhubung ke jaringan internet kampus?,bagaimana cara terhubung ke jaringan internet kampus,lokasi_fasilitas,g052,parafrase,train
+r0320,Apa sanksi jika terlambat membayar UKT?,apa sanksi jika terlambat membayar ukt,biaya_ukt,g018,parafrase,train
+r0322,kuliah semester ganjil mulai tanggal berapa ya?,kuliah semester ganjil mulai tanggal berapa ya,jadwal_akademik,g001,parafrase,train
+r0324,deadline bayar ukt kpn,deadline bayar ukt kapan,biaya_ukt,g014,parafrase,train
+r0325,pkl berapa bulan?,pkl berapa bulan,kkn_pkl,g035,parafrase,train
+r0326,jdwl kul kelas IF23B dmn ya,jadwal kuliah kelas if23b dimana ya,jadwal_akademik,g006,parafrase,train
+r0330,Bagaimana cara menghubungi dosen pembimbing akademik saya?,bagaimana cara menghubungi dosen pembimbing akademik saya,kontak_prodi_dosen,g045,seed,train
+r0331,ktm hilang gimana?,ktm hilang bagaimana,surat_layanan_akademik,g041,parafrase,train
+r0332,UTS dilaksanakan minggu ke berapa?,uts dilaksanakan minggu ke berapa,jadwal_akademik,g003,parafrase,train
+r0333,Bagaimana cara mengetahui ruang kelas perkuliahan?,bagaimana cara mengetahui ruang kelas perkuliahan,lokasi_fasilitas,g053,parafrase,train
+r0334,ukt bisa transfer lewat atm gak,ukt bisa transfer lewat atm tidak,biaya_ukt,g015,parafrase,train
+r0336,mau daftar sidang akhir gmn caranya,mau daftar sidang akhir bagaimana caranya,skripsi_ta,g028,parafrase,train
+r0337,halooo,halooo,sapaan_lainnya,g055,parafrase,train
+r0339,dokumen beasiswa dikirim kemana,dokumen beasiswa dikirim kemana,beasiswa,g023,parafrase,train
+r0340,Apakah ada wifi kampus untuk mahasiswa?,apakah ada wifi kampus untuk mahasiswa,lokasi_fasilitas,g052,seed,train
+r0341,nomor admin prodi yg 0857-1122-3344 masih aktif gak?,nomor admin prodi yang <phone> masih aktif tidak,kontak_prodi_dosen,g066,simulasi_chat,train
+r0343,Prosedur penggantian Kartu Tanda Mahasiswa yang rusak?,prosedur penggantian kartu tanda mahasiswa yang rusak,surat_layanan_akademik,g041,parafrase,train
+r0344,Berapa maksimal SKS yang boleh diambil semester ini?,berapa maksimal sks yang boleh diambil semester ini,krs_registrasi,g010,seed,train
+r0346,Berapa batas maksimal plagiasi untuk skripsi?,berapa batas maksimal plagiasi untuk skripsi,skripsi_ta,g030,seed,train
+r0350,pedoman penulisan skripsi ada dimana?,pedoman penulisan skripsi ada dimana,skripsi_ta,g029,parafrase,train
+r0351,"ipk 3,5 bisa ambil 24 sks gak",ipk 3 5 bisa ambil 24 sks tidak,krs_registrasi,g010,parafrase,train
+r0355,Bagaimana cara menghubungi admin prodi Informatika?,bagaimana cara menghubungi admin prodi informatika,kontak_prodi_dosen,g043,seed,train
+r0357,kelas if23b di ruang mana?,kelas if23b di ruang mana,lokasi_fasilitas,g053,parafrase,train
+r0359,Apa alamat email resmi fakultas?,apa alamat email resmi fakultas,kontak_prodi_dosen,g047,seed,train
+r0361,maps kampus fast dong,maps kampus fast dong,lokasi_fasilitas,g049,parafrase,train
+r0363,cp prodi informatika,kontak prodi informatika,kontak_prodi_dosen,g043,parafrase,train
+r0364,password wifi fakultas apa,password wifi fakultas apa,lokasi_fasilitas,g052,parafrase,train
+r0365,pengajuan judul tugas akhir gmn,pengajuan judul tugas akhir bagaimana,skripsi_ta,g025,parafrase,train
+r0368,salah jawab bot,salah jawab bot,sapaan_lainnya,g060,parafrase,train
+r0369,Apa syarat pengajuan keringanan UKT?,apa syarat pengajuan keringanan ukt,biaya_ukt,g017,parafrase,train
+r0370,Apakah UKT bisa dibayar melalui virtual account?,apakah ukt bisa dibayar melalui virtual account,biaya_ukt,g015,parafrase,train
+r0371,Terima kasih atas informasinya,terima kasih atas informasinya,sapaan_lainnya,g056,seed,train
+r0372,laporan magang dikumpul kemana,laporan magang dikumpul kemana,kkn_pkl,g036,parafrase,train
+r0373,beasiswa prestasi buka kapan?,beasiswa prestasi buka kapan,beasiswa,g021,parafrase,train
+r0378,ukt blm lunas tp mau krs gmn,ukt belum lunas tapi mau krs bagaimana,biaya_ukt,g018,parafrase,train
+r0381,"Saya belum membayar UKT, apakah masih bisa mengisi KRS?",saya belum membayar ukt apakah masih bisa mengisi krs,biaya_ukt,g018,seed,train

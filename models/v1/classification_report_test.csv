@@ -1,0 +1,14 @@
+,precision,recall,f1-score,support
+beasiswa,0.857,1.0,0.923,6.0
+biaya_ukt,0.857,1.0,0.923,6.0
+jadwal_akademik,1.0,1.0,1.0,6.0
+kkn_pkl,0.857,1.0,0.923,6.0
+kontak_prodi_dosen,0.857,1.0,0.923,6.0
+krs_registrasi,1.0,1.0,1.0,6.0
+lokasi_fasilitas,0.8,0.667,0.727,6.0
+sapaan_lainnya,1.0,0.833,0.909,6.0
+skripsi_ta,0.75,1.0,0.857,6.0
+surat_layanan_akademik,1.0,0.333,0.5,6.0
+accuracy,0.883,0.883,0.883,0.883
+macro avg,0.898,0.883,0.869,60.0
+weighted avg,0.898,0.883,0.869,60.0

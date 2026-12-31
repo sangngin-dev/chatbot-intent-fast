@@ -1,0 +1,61 @@
+id,text,text_clean,intent,group_id,pred,confidence,benar,fallback
+r0010,mau bayar ukt 2 kali bisa?,mau bayar ukt 2 kali bisa,biaya_ukt,g016,biaya_ukt,0.999,True,False
+r0011,Apakah ada tempat parkir untuk mahasiswa?,apakah ada tempat parkir untuk mahasiswa,lokasi_fasilitas,g054,lokasi_fasilitas,0.741,True,False
+r0013,kaprodi if siapa namanya,kaprodi informatika siapa namanya,kontak_prodi_dosen,g044,kontak_prodi_dosen,0.499,True,True
+r0014,jadwal sempro bulan ini,jadwal seminar proposal bulan ini,skripsi_ta,g027,skripsi_ta,0.877,True,False
+r0035,cukup sekian,cukup sekian,sapaan_lainnya,g059,skripsi_ta,0.357,False,True
+r0040,boleh parkir mobil di kampus ga,boleh parkir mobil di kampus tidak,lokasi_fasilitas,g054,lokasi_fasilitas,0.994,True,False
+r0045,UAS berlangsung berapa minggu?,uas berlangsung berapa minggu,jadwal_akademik,g004,jadwal_akademik,0.646,True,False
+r0065,Apakah UKT bisa diangsur atau dicicil?,apakah ukt bisa diangsur atau dicicil,biaya_ukt,g016,biaya_ukt,0.96,True,False
+r0066,"Baik, terima kasih, selamat sore",baik terima kasih selamat sore,sapaan_lainnya,g059,sapaan_lainnya,0.997,True,False
+r0070,Kapan jadwal UAS dan berapa lama pelaksanaannya?,kapan jadwal uas dan berapa lama pelaksanaannya,jadwal_akademik,g004,jadwal_akademik,0.914,True,False
+r0080,Bagaimana prosedur pengajuan angsuran UKT?,bagaimana prosedur pengajuan angsuran ukt,biaya_ukt,g016,biaya_ukt,0.973,True,False
+r0081,lupa password siakad jadi ga bisa krs,lupa password siakad jadi tidak bisa krs,krs_registrasi,g009,krs_registrasi,0.988,True,False
+r0086,biaya legalisir ijazah ada gak,biaya legalisir ijazah ada tidak,surat_layanan_akademik,g040,surat_layanan_akademik,0.824,True,False
+r0095,ujian akhir semester mulai kapan?,ujian akhir semester mulai kapan,jadwal_akademik,g004,jadwal_akademik,0.912,True,False
+r0101,Berapa IPK minimal untuk mendaftar beasiswa?,berapa ipk minimal untuk mendaftar beasiswa,beasiswa,g022,beasiswa,0.89,True,False
+r0108,Apakah legalisir bisa diwakilkan?,apakah legalisir bisa diwakilkan,surat_layanan_akademik,g040,surat_layanan_akademik,0.817,True,False
+r0112,sempro kapan dilaksanakan?,seminar proposal kapan dilaksanakan,skripsi_ta,g027,skripsi_ta,0.773,True,False
+r0143,Mohon info nama Koordinator Program Studi Informatika,mohon info nama koordinator program studi informatika,kontak_prodi_dosen,g044,kontak_prodi_dosen,0.828,True,False
+r0158,boleh nyicil ukt ga min,boleh nyicil ukt tidak min,biaya_ukt,g016,biaya_ukt,0.89,True,False
+r0167,jadwal uas udh ada blm,jadwal uas sudah ada belum,jadwal_akademik,g004,jadwal_akademik,0.945,True,False
+r0181,parkiran mahasiswa di sebelah mana,parkir mahasiswa di sebelah mana,lokasi_fasilitas,g054,lokasi_fasilitas,0.988,True,False
+r0183,Apakah parkir kampus berbayar?,apakah parkir kampus berbayar,lokasi_fasilitas,g054,lokasi_fasilitas,0.993,True,False
+r0191,Apakah ada syarat IPK untuk beasiswa?,apakah ada syarat ipk untuk beasiswa,beasiswa,g022,beasiswa,0.953,True,False
+r0202,udah itu aja,sudah itu aja,sapaan_lainnya,g059,sapaan_lainnya,0.657,True,False
+r0205,sip bye,sip bye,sapaan_lainnya,g059,sapaan_lainnya,0.333,True,True
+r0207,Bagaimana cara melegalisir ijazah dan transkrip?,bagaimana cara melegalisir ijazah dan transkrip,surat_layanan_akademik,g040,surat_layanan_akademik,0.992,True,False
+r0224,ipk min buat beasiswa brp?,ipk min buat beasiswa berapa,beasiswa,g022,beasiswa,0.841,True,False
+r0232,mau legalisir ijazah buat daftar kerja,mau legalisir ijazah buat daftar kerja,surat_layanan_akademik,g040,surat_layanan_akademik,0.906,True,False
+r0237,dadah,dadah,sapaan_lainnya,g059,sapaan_lainnya,0.333,True,True
+r0241,Apa syarat mengikuti KKN?,apa syarat mengikuti kkn,kkn_pkl,g032,kkn_pkl,0.666,True,False
+r0243,Bagaimana cara mendaftar seminar proposal?,bagaimana cara mendaftar seminar proposal,skripsi_ta,g027,skripsi_ta,0.834,True,False
+r0250,Siapa ketua program studi Informatika?,siapa ketua program studi informatika,kontak_prodi_dosen,g044,kontak_prodi_dosen,0.746,True,False
+r0254,ipk saya dibawah 3 masih bisa beasiswa?,ipk saya dibawah 3 masih bisa beasiswa,beasiswa,g022,beasiswa,0.754,True,False
+r0255,ada keringanan cicilan ukt,ada keringanan cicilan ukt,biaya_ukt,g016,biaya_ukt,0.978,True,False
+r0257,Akun SIAKAD saya terkunci saat pengisian KRS,akun siakad saya terkunci saat pengisian krs,krs_registrasi,g009,krs_registrasi,0.996,True,False
+r0286,ketua prodi if sekarang siapa ya,ketua prodi informatika sekarang siapa ya,kontak_prodi_dosen,g044,kontak_prodi_dosen,0.889,True,False
+r0288,area parkir fast,area parkir fast,lokasi_fasilitas,g054,lokasi_fasilitas,0.891,True,False
+r0292,ipk 3 bisa daftar beasiswa ga,ipk 3 bisa daftar beasiswa tidak,beasiswa,g022,beasiswa,0.904,True,False
+r0296,Kapan jadwal seminar proposal skripsi?,kapan jadwal seminar proposal skripsi,skripsi_ta,g027,skripsi_ta,0.985,True,False
+r0303,legalisasi transkrip brp lama,legalisir transkrip berapa lama,surat_layanan_akademik,g040,surat_layanan_akademik,0.99,True,False
+r0314,syarat ikut sempro apa aja,syarat ikut seminar proposal apa aja,skripsi_ta,g027,skripsi_ta,0.899,True,False
+r0317,boleh kkn kalau masih ada matkul ngulang?,boleh kkn kalau masih ada mata kuliah ngulang,kkn_pkl,g032,kkn_pkl,0.573,True,False
+r0319,kaprodi informatika siapa?,kaprodi informatika siapa,kontak_prodi_dosen,g044,kontak_prodi_dosen,0.499,True,True
+r0321,login siakad gagal trs pdhl mau krs,login siakad gagal terus padahal mau krs,krs_registrasi,g009,krs_registrasi,0.993,True,False
+r0323,gak bisa login siakad buat krs gimana ya,tidak bisa login siakad buat krs bagaimana ya,krs_registrasi,g009,krs_registrasi,0.986,True,False
+r0327,siapa kepala prodi informatika,siapa kepala prodi informatika,kontak_prodi_dosen,g044,kontak_prodi_dosen,0.959,True,False
+r0328,ukt bisa dicicil gak,ukt bisa dicicil tidak,biaya_ukt,g016,biaya_ukt,0.998,True,False
+r0342,parkir motor dimana?,parkir motor dimana,lokasi_fasilitas,g054,lokasi_fasilitas,0.978,True,False
+r0345,siakad error ga bisa masuk pas mau krs,siakad error tidak bisa masuk pas mau krs,krs_registrasi,g009,krs_registrasi,0.966,True,False
+r0347,Siapa saja yang boleh mendaftar KKN?,siapa saja yang boleh mendaftar kkn,kkn_pkl,g032,kkn_pkl,0.747,True,False
+r0349,syarat ikut kkn apa aja?,syarat ikut kkn apa aja,kkn_pkl,g032,kkn_pkl,0.868,True,False
+r0352,"Saya tidak bisa login ke SIAKAD untuk mengisi KRS, apa yang harus dilakukan?",saya tidak bisa login ke siakad untuk mengisi krs apa yang harus dilakukan,krs_registrasi,g009,krs_registrasi,0.882,True,False
+r0354,legalisir ijazah dimana?,legalisir ijazah dimana,surat_layanan_akademik,g040,surat_layanan_akademik,0.977,True,False
+r0356,Mohon info jadwal ujian akhir semester ganjil,mohon info jadwal ujian akhir semester ganjil,jadwal_akademik,g004,jadwal_akademik,0.965,True,False
+r0358,daftar seminar proposal dimana,daftar seminar proposal dimana,skripsi_ta,g027,skripsi_ta,0.896,True,False
+r0360,persyaratan kuliah kerja nyata,persyaratan kuliah kerja nyata,kkn_pkl,g032,kkn_pkl,0.727,True,False
+r0366,standar ipk beasiswa berapa ya,standar ipk beasiswa berapa ya,beasiswa,g022,beasiswa,0.911,True,False
+r0375,uas kpn ya kak,uas kapan ya kak,jadwal_akademik,g004,jadwal_akademik,0.732,True,False
+r0376,minimal sks buat kkn brp,minimal sks buat kkn berapa,kkn_pkl,g032,kkn_pkl,0.891,True,False
+r0380,"Oke, sampai jumpa",oke sampai jumpa,sapaan_lainnya,g059,sapaan_lainnya,0.523,True,True

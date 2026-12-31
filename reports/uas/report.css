@@ -1,0 +1,26 @@
+@page { size: A4; margin: 2cm 2cm 2cm 2.3cm; }
+html { font-family: Arial, "Liberation Sans", Helvetica, sans-serif; font-size: 11pt; }
+body { line-height: 1.38; color: #111; margin: 0; }
+.cover { height: 25.3cm; display: flex; flex-direction: column; justify-content: space-between; text-align: center; page-break-after: always; }
+.c-top { font-size: 12pt; font-weight: bold; margin-top: 1.5cm; }
+.c-title { font-size: 18pt; line-height: 1.3; margin: 0; border: none; }
+.c-sub { font-size: 11.5pt; }
+.c-id { width: 70%; margin: 0 auto; font-size: 11pt; border: none; }
+.c-id td { border: none; padding: 3px 6px; text-align: left; }
+.c-id td:first-child { width: 28%; font-weight: bold; }
+.c-bot { font-size: 11.5pt; font-weight: bold; margin-bottom: .5cm; }
+h2 { font-size: 13pt; margin: 1.0em 0 .35em; border-bottom: 1px solid #999; padding-bottom: 2px; page-break-after: avoid; }
+p, li { text-align: justify; margin: .35em 0; }
+ul { margin: .3em 0; padding-left: 1.3em; }
+table { border-collapse: collapse; width: 100%; margin: .45em 0 .7em; font-size: 9.3pt; }
+tr { page-break-inside: avoid; }
+th, td { border: 1px solid #888; padding: 2.5px 5px; vertical-align: top; text-align: left; }
+th { background: #e8e8e8; }
+code { font-family: "Liberation Mono", Consolas, monospace; font-size: 9pt; }
+figure { margin: .5em 0; text-align: center; page-break-inside: avoid; }
+figcaption { font-size: 9pt; font-style: italic; margin-top: 2px; }
+.two p { text-align: center; }
+.two img { vertical-align: middle; }
+img { max-width: 100%; }
+img.float { float: right; width: 41%; margin: 0 0 6px 12px; border: 1px solid #ccc; }
+.clear { clear: both; }

@@ -1,0 +1,61 @@
+id,text,text_clean,intent,group_id,source,split
+r0002,Bagaimana prosedur pengajuan tempat PKL atau magang?,bagaimana prosedur pengajuan tempat pkl atau magang,kkn_pkl,g033,seed,val
+r0003,tutorial isi krs online dong,tutorial isi krs online dong,krs_registrasi,g008,parafrase,val
+r0012,Bagaimana cara meminta transkrip nilai sementara?,bagaimana cara meminta transkrip nilai sementara,surat_layanan_akademik,g038,seed,val
+r0015,Berapa besaran UKT untuk prodi Informatika?,berapa besaran ukt untuk prodi informatika,biaya_ukt,g013,seed,val
+r0016,Apakah tempat praktik kerja lapangan ditentukan kampus?,apakah tempat praktik kerja lapangan ditentukan kampus,kkn_pkl,g033,parafrase,val
+r0018,Bagaimana cuaca hari ini?,bagaimana cuaca hari ini,sapaan_lainnya,g058,seed,val
+r0024,jam kerja bagian akademik,jam kerja bagian akademik,kontak_prodi_dosen,g046,parafrase,val
+r0032,kalender akdemik tahun ini ada di web mana ya,kalender akademik tahun ini ada di web mana ya,jadwal_akademik,g002,parafrase,val
+r0033,berapa sih bayar kuliah di fast,berapa sih bayar kuliah di fast,biaya_ukt,g013,parafrase,val
+r0039,Bagaimana cara mengisi KRS secara online?,bagaimana cara mengisi krs secara online,krs_registrasi,g008,seed,val
+r0047,ukt if golongan berapa aja,ukt informatika golongan berapa aja,biaya_ukt,g013,parafrase,val
+r0059,Siapa pemenang pertandingan sepak bola semalam?,siapa pemenang pertandingan sepak bola semalam,sapaan_lainnya,g058,parafrase,val
+r0060,Langkah-langkah pengisian KRS online seperti apa?,langkah-langkah pengisian krs online seperti apa,krs_registrasi,g008,parafrase,val
+r0064,lab kom buka jam brp,lab komputer buka jam berapa,lokasi_fasilitas,g050,parafrase,val
+r0067,ukt informatika brp ya,ukt informatika berapa ya,biaya_ukt,g013,parafrase,val
+r0071,Apa syarat mendaftar beasiswa KIP Kuliah?,apa syarat mendaftar beasiswa kip kuliah,beasiswa,g020,seed,val
+r0072,mhs lama bisa daftar kip kuliah ga,mahasiswa lama bisa daftar kip kuliah tidak,beasiswa,g020,parafrase,val
+r0082,akademik buka jam brp,akademik buka jam berapa,kontak_prodi_dosen,g046,parafrase,val
+r0088,Mohon info nominal Uang Kuliah Tunggal Informatika,mohon info nominal uang kuliah tunggal informatika,biaya_ukt,g013,parafrase,val
+r0094,kalender akademik bisa dilihat dimana?,kalender akademik bisa dilihat dimana,jadwal_akademik,g002,parafrase,val
+r0099,Apakah laboratorium komputer bisa dipakai di luar jam kuliah?,apakah laboratorium komputer bisa dipakai di luar jam kuliah,lokasi_fasilitas,g050,parafrase,val
+r0106,jam operasional tu fakultas?,jam operasional tata usaha fakultas,kontak_prodi_dosen,g046,parafrase,val
+r0109,cara dapat dosen pembimbing gmn,cara dapat dosen pembimbing bagaimana,skripsi_ta,g026,parafrase,val
+r0114,kip k daftarnya gmn,kip k daftarnya bagaimana,beasiswa,g020,parafrase,val
+r0118,minta transkrip ke bagian akademik ya?,minta transkrip ke bagian akademik ya,surat_layanan_akademik,g038,parafrase,val
+r0124,cetak transkrip nilai gmn,cetak transkrip nilai bagaimana,surat_layanan_akademik,g038,parafrase,val
+r0128,persyaratan kipk utk semester atas,persyaratan kip kuliah untuk semester atas,beasiswa,g020,parafrase,val
+r0137,magang pilih tempat sendiri bisa ga,magang pilih tempat sendiri bisa tidak,kkn_pkl,g033,parafrase,val
+r0140,Apakah mahasiswa bisa memilih pembimbing tugas akhir?,apakah mahasiswa bisa memilih pembimbing tugas akhir,skripsi_ta,g026,parafrase,val
+r0141,Di mana saya bisa melihat kalender akademik tahun ini?,di mana saya bisa melihat kalender akademik tahun ini,jadwal_akademik,g002,seed,val
+r0142,tata usaha fast tutup jam berapa,tata usaha fast tutup jam berapa,kontak_prodi_dosen,g046,parafrase,val
+r0144,Apakah kalender akademik sudah diumumkan?,apakah kalender akademik sudah diumumkan,jadwal_akademik,g002,parafrase,val
+r0149,transkrip sementara mintanya dimana?,transkrip sementara mintanya dimana,surat_layanan_akademik,g038,parafrase,val
+r0150,cara ajukan tempat pkl gmn?,cara ajukan tempat pkl bagaimana,kkn_pkl,g033,parafrase,val
+r0152,pembagian dosen pembimbing ta kapan,pembagian dosen pembimbing tugas akhir kapan,skripsi_ta,g026,parafrase,val
+r0189,pkl dimana aja yg boleh,pkl dimana aja yang boleh,kkn_pkl,g033,parafrase,val
+r0193,kalender akd udh keluar blm,kalender akademik sudah keluar belum,jadwal_akademik,g002,parafrase,val
+r0201,Bagaimana prosedur pendaftaran KIP Kuliah?,bagaimana prosedur pendaftaran kip kuliah,beasiswa,g020,parafrase,val
+r0209,ganti dospem bisa ga,ganti dosen pembimbing bisa tidak,skripsi_ta,g026,parafrase,val
+r0211,pengajuan lokasi magang ke siapa,pengajuan lokasi magang ke siapa,kkn_pkl,g033,parafrase,val
+r0215,syarat kip kuliah apa aja?,syarat kip kuliah apa aja,beasiswa,g020,parafrase,val
+r0221,Apakah transkrip nilai bisa diunduh dari SIAKAD?,apakah transkrip nilai bisa diunduh dari siakad,surat_layanan_akademik,g038,parafrase,val
+r0222,pinjam lab buat praktikum gmn,pinjam lab buat praktikum bagaimana,lokasi_fasilitas,g050,parafrase,val
+r0225,biaya kuliah per semester prodi informatika berapa?,biaya kuliah per semester prodi informatika berapa,biaya_ukt,g013,parafrase,val
+r0236,gmn cara ngisi krs,bagaimana cara ngisi krs,krs_registrasi,g008,parafrase,val
+r0251,Bagaimana cara memilih dosen pembimbing skripsi?,bagaimana cara memilih dosen pembimbing skripsi,skripsi_ta,g026,seed,val
+r0263,Di mana letak laboratorium komputer?,di mana letak laboratorium komputer,lokasi_fasilitas,g050,seed,val
+r0271,butuh transkrip buat lamar magang,butuh transkrip buat lamar magang,surat_layanan_akademik,g038,parafrase,val
+r0278,caranya krs onlen gmna,caranya krs online bagaimana,krs_registrasi,g008,parafrase,val
+r0284,ruang lab informatika lantai berapa,ruang lab informatika lantai berapa,lokasi_fasilitas,g050,parafrase,val
+r0293,minta link kalender akademik dong,minta link kalender akademik dong,jadwal_akademik,g002,parafrase,val
+r0306,lab komputer dimana?,lab komputer dimana,lokasi_fasilitas,g050,parafrase,val
+r0307,ceritain lelucon dong,ceritain lelucon dong,sapaan_lainnya,g058,parafrase,val
+r0310,harga bensin sekarang brp,harga bensin sekarang berapa,sapaan_lainnya,g058,parafrase,val
+r0315,cara isi krs di siakad gimana?,cara isi krs di siakad bagaimana,krs_registrasi,g008,parafrase,val
+r0335,Apakah layanan akademik buka hari Sabtu?,apakah layanan akademik buka hari sabtu,kontak_prodi_dosen,g046,parafrase,val
+r0353,rekomendasi tempat makan dekat kampus,rekomendasi tempat makan dekat kampus,sapaan_lainnya,g058,parafrase,val
+r0362,hari ini hujan gak,hari ini hujan tidak,sapaan_lainnya,g058,parafrase,val
+r0367,dospem skripsi dipilih sendiri atau ditentukan?,dosen pembimbing skripsi dipilih sendiri atau ditentukan,skripsi_ta,g026,parafrase,val
+r0379,Jam berapa layanan administrasi fakultas buka?,jam berapa layanan administrasi fakultas buka,kontak_prodi_dosen,g046,seed,val

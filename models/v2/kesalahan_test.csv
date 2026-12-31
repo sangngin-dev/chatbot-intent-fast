@@ -1,0 +1,2 @@
+id,text,text_clean,intent,group_id,pred,confidence,benar,fallback
+r0035,cukup sekian,cukup sekian,sapaan_lainnya,g059,skripsi_ta,0.357,False,True

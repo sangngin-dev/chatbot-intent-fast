@@ -1,0 +1,41 @@
+id,text,intent,pred_v1,conf_v1,status_v1,pred_v2,conf_v2,status_v2
+u01,minggu tenang sebelum uas mulai kapan ya,jadwal_akademik,jadwal_akademik,0.973,ok,jadwal_akademik,0.978,ok
+u02,perkuliahan semester genap dimulai bulan apa,jadwal_akademik,jadwal_akademik,0.694,ok,jadwal_akademik,0.69,ok
+u03,jadwal ujian susulan uts ada dimana,jadwal_akademik,jadwal_akademik,0.994,ok,jadwal_akademik,0.993,ok
+u04,hari ini ada kuliah gak atau tanggal merah,jadwal_akademik,sapaan_lainnya,0.585,fallback,sapaan_lainnya,0.593,ok
+u05,krs semester depan dibuka tanggal berapa,krs_registrasi,krs_registrasi,0.956,ok,krs_registrasi,0.949,ok
+u06,dosen pa belum acc krs saya gmn,krs_registrasi,kontak_prodi_dosen,0.714,ok,kontak_prodi_dosen,0.722,ok
+u07,boleh ambil matkul semester atas di krs?,krs_registrasi,krs_registrasi,0.981,ok,krs_registrasi,0.978,ok
+u08,aku telat daftar ulang masih bisa ga,krs_registrasi,krs_registrasi,0.552,fallback,krs_registrasi,0.632,ok
+u09,ukt semester ini naik ga,biaya_ukt,biaya_ukt,0.983,ok,biaya_ukt,0.984,ok
+u10,va pembayaran ukt saya kok expired,biaya_ukt,biaya_ukt,0.998,ok,biaya_ukt,0.998,ok
+u11,bisa minta keringanan ukt karena ortu kena phk?,biaya_ukt,biaya_ukt,0.981,ok,biaya_ukt,0.982,ok
+u12,bukti bayar ukt diserahkan kemana,biaya_ukt,biaya_ukt,0.992,ok,biaya_ukt,0.993,ok
+u13,ada beasiswa bank indonesia gak tahun ini,beasiswa,beasiswa,0.744,ok,beasiswa,0.715,ok
+u14,penerima kip boleh daftar beasiswa lain?,beasiswa,beasiswa,0.999,ok,beasiswa,0.999,ok
+u15,syarat beasiswa prestasi non akademik apa aja,beasiswa,beasiswa,0.988,ok,beasiswa,0.989,ok
+u16,beasiswa djarum buat anak informatika bisa?,beasiswa,beasiswa,0.962,ok,beasiswa,0.959,ok
+u17,berapa lama bimbingan skripsi biasanya,skripsi_ta,skripsi_ta,0.969,ok,skripsi_ta,0.972,ok
+u18,format cover proposal ta seperti apa,skripsi_ta,skripsi_ta,0.985,ok,skripsi_ta,0.985,ok
+u19,revisi setelah sidang dikumpulkan kapan,skripsi_ta,skripsi_ta,0.523,fallback,skripsi_ta,0.518,fallback
+u20,boleh ganti judul skripsi setelah sempro?,skripsi_ta,skripsi_ta,0.999,ok,skripsi_ta,0.999,ok
+u21,lokasi kkn bisa milih sendiri ga,kkn_pkl,kkn_pkl,0.95,ok,kkn_pkl,0.951,ok
+u22,magang di startup bisa dihitung pkl?,kkn_pkl,kkn_pkl,0.999,ok,kkn_pkl,0.999,ok
+u23,laporan pkl ditandatangani siapa aja,kkn_pkl,kkn_pkl,0.992,ok,kkn_pkl,0.992,ok
+u24,kkn tematik tahun ini temanya apa,kkn_pkl,kkn_pkl,0.91,ok,kkn_pkl,0.896,ok
+u25,surat rekomendasi untuk lomba minta ke siapa,surat_layanan_akademik,surat_layanan_akademik,0.441,fallback,surat_layanan_akademik,0.463,fallback
+u26,cara minta surat keterangan lulus,surat_layanan_akademik,surat_layanan_akademik,0.979,ok,surat_layanan_akademik,0.985,ok
+u27,transkrip resmi bahasa inggris bisa dibuat?,surat_layanan_akademik,surat_layanan_akademik,0.854,ok,surat_layanan_akademik,0.855,ok
+u28,ktm saya belum jadi padahal udah lama,surat_layanan_akademik,surat_layanan_akademik,0.565,fallback,surat_layanan_akademik,0.591,ok
+u29,nomor wa admin akademik berapa,kontak_prodi_dosen,kontak_prodi_dosen,0.977,ok,kontak_prodi_dosen,0.979,ok
+u30,dekan fakultas sains dan teknologi siapa,kontak_prodi_dosen,lokasi_fasilitas,0.52,fallback,lokasi_fasilitas,0.519,fallback
+u31,mau konsultasi sama dosen wali jam berapa,kontak_prodi_dosen,kontak_prodi_dosen,0.966,ok,kontak_prodi_dosen,0.96,ok
+u32,akun youtube fakultas ada?,kontak_prodi_dosen,kontak_prodi_dosen,0.476,fallback,kontak_prodi_dosen,0.389,fallback
+u33,kantin kampus ada dimana,lokasi_fasilitas,lokasi_fasilitas,0.954,ok,lokasi_fasilitas,0.99,ok
+u34,ruang baca prodi buka sampai jam berapa,lokasi_fasilitas,kontak_prodi_dosen,0.689,ok,kontak_prodi_dosen,0.695,ok
+u35,kampus bangli itu buat prodi apa aja,lokasi_fasilitas,kontak_prodi_dosen,0.3,fallback,lokasi_fasilitas,0.341,fallback
+u36,bisa pinjam proyektor buat presentasi?,lokasi_fasilitas,lokasi_fasilitas,0.308,fallback,lokasi_fasilitas,0.38,fallback
+u37,selamat malam min,sapaan_lainnya,sapaan_lainnya,0.97,ok,sapaan_lainnya,0.975,ok
+u38,oke paham terima kasih,sapaan_lainnya,sapaan_lainnya,0.984,ok,sapaan_lainnya,0.984,ok
+u39,kamu pakai ai apa,sapaan_lainnya,sapaan_lainnya,0.714,ok,sapaan_lainnya,0.704,ok
+u40,siapa presiden indonesia sekarang,sapaan_lainnya,sapaan_lainnya,0.822,ok,sapaan_lainnya,0.848,ok

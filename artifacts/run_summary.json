@@ -1,0 +1,102 @@
+{
+  "seed": 42,
+  "sklearn_version": "1.9.1",
+  "pandas_version": "3.0.5",
+  "eda_raw": {
+    "n_rows": 381,
+    "n_intent": 10,
+    "n_groups": 73,
+    "n_missing_or_empty": 3,
+    "n_exact_duplicates": 8,
+    "label_counts": {
+      "krs_registrasi": 41,
+      "beasiswa": 40,
+      "sapaan_lainnya": 39,
+      "biaya_ukt": 38,
+      "jadwal_akademik": 38,
+      "kontak_prodi_dosen": 37,
+      "kkn_pkl": 37,
+      "skripsi_ta": 37,
+      "surat_layanan_akademik": 37,
+      "lokasi_fasilitas": 37
+    },
+    "source_counts": {
+      "parafrase": 306,
+      "seed": 62,
+      "simulasi_chat": 13
+    },
+    "words_mean": 5.34,
+    "words_median": 5.0,
+    "words_min": 1,
+    "words_max": 14,
+    "chars_mean": 33.55
+  },
+  "cleaning": {
+    "awal": 381,
+    "setelah_hapus_kosong": 378,
+    "setelah_hapus_duplikat_persis": 370,
+    "duplikat_setelah_normalisasi": 0,
+    "konflik_label": 0,
+    "akhir": 370
+  },
+  "split_sizes": {
+    "train": 250,
+    "val": 60,
+    "test": 60
+  },
+  "split_groups": {
+    "train": 50,
+    "val": 10,
+    "test": 10
+  },
+  "leakage_check": {
+    "group_overlap_train_val": 0,
+    "group_overlap_train_test": 0,
+    "group_overlap_val_test": 0,
+    "text_overlap_train_test": 0,
+    "text_overlap_train_val": 0
+  },
+  "tfidf_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "sublinear_tf": true,
+    "lowercase": false,
+    "token_pattern": "(?u)<\\w+>|\\b\\w+\\b"
+  },
+  "vocab_size": 1183,
+  "vocab_unigram": 357,
+  "matrix_shape": {
+    "train": [
+      250,
+      1183
+    ],
+    "val": [
+      60,
+      1183
+    ],
+    "test": [
+      60,
+      1183
+    ]
+  },
+  "matrix_density_train": 0.00837,
+  "oov_rate": {
+    "val": 0.2918,
+    "test": 0.2305
+  },
+  "labels": [
+    "beasiswa",
+    "biaya_ukt",
+    "jadwal_akademik",
+    "kkn_pkl",
+    "kontak_prodi_dosen",
+    "krs_registrasi",
+    "lokasi_fasilitas",
+    "sapaan_lainnya",
+    "skripsi_ta",
+    "surat_layanan_akademik"
+  ]
+}

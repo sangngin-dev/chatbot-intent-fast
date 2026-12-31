@@ -1,0 +1,11 @@
+intent,train,val,test
+beasiswa,25,6,6
+biaya_ukt,25,6,6
+jadwal_akademik,25,6,6
+kkn_pkl,25,6,6
+kontak_prodi_dosen,25,6,6
+krs_registrasi,25,6,6
+lokasi_fasilitas,25,6,6
+sapaan_lainnya,25,6,6
+skripsi_ta,25,6,6
+surat_layanan_akademik,25,6,6

@@ -1,0 +1,41 @@
+id,text,intent
+u01,minggu tenang sebelum uas mulai kapan ya,jadwal_akademik
+u02,perkuliahan semester genap dimulai bulan apa,jadwal_akademik
+u03,jadwal ujian susulan uts ada dimana,jadwal_akademik
+u04,hari ini ada kuliah gak atau tanggal merah,jadwal_akademik
+u05,krs semester depan dibuka tanggal berapa,krs_registrasi
+u06,dosen pa belum acc krs saya gmn,krs_registrasi
+u07,boleh ambil matkul semester atas di krs?,krs_registrasi
+u08,aku telat daftar ulang masih bisa ga,krs_registrasi
+u09,ukt semester ini naik ga,biaya_ukt
+u10,va pembayaran ukt saya kok expired,biaya_ukt
+u11,bisa minta keringanan ukt karena ortu kena phk?,biaya_ukt
+u12,bukti bayar ukt diserahkan kemana,biaya_ukt
+u13,ada beasiswa bank indonesia gak tahun ini,beasiswa
+u14,penerima kip boleh daftar beasiswa lain?,beasiswa
+u15,syarat beasiswa prestasi non akademik apa aja,beasiswa
+u16,beasiswa djarum buat anak informatika bisa?,beasiswa
+u17,berapa lama bimbingan skripsi biasanya,skripsi_ta
+u18,format cover proposal ta seperti apa,skripsi_ta
+u19,revisi setelah sidang dikumpulkan kapan,skripsi_ta
+u20,boleh ganti judul skripsi setelah sempro?,skripsi_ta
+u21,lokasi kkn bisa milih sendiri ga,kkn_pkl
+u22,magang di startup bisa dihitung pkl?,kkn_pkl
+u23,laporan pkl ditandatangani siapa aja,kkn_pkl
+u24,kkn tematik tahun ini temanya apa,kkn_pkl
+u25,surat rekomendasi untuk lomba minta ke siapa,surat_layanan_akademik
+u26,cara minta surat keterangan lulus,surat_layanan_akademik
+u27,transkrip resmi bahasa inggris bisa dibuat?,surat_layanan_akademik
+u28,ktm saya belum jadi padahal udah lama,surat_layanan_akademik
+u29,nomor wa admin akademik berapa,kontak_prodi_dosen
+u30,dekan fakultas sains dan teknologi siapa,kontak_prodi_dosen
+u31,mau konsultasi sama dosen wali jam berapa,kontak_prodi_dosen
+u32,akun youtube fakultas ada?,kontak_prodi_dosen
+u33,kantin kampus ada dimana,lokasi_fasilitas
+u34,ruang baca prodi buka sampai jam berapa,lokasi_fasilitas
+u35,kampus bangli itu buat prodi apa aja,lokasi_fasilitas
+u36,bisa pinjam proyektor buat presentasi?,lokasi_fasilitas
+u37,selamat malam min,sapaan_lainnya
+u38,oke paham terima kasih,sapaan_lainnya
+u39,kamu pakai ai apa,sapaan_lainnya
+u40,siapa presiden indonesia sekarang,sapaan_lainnya

@@ -1,0 +1,7 @@
+versi,set,n,macro_f1,accuracy,dijawab_benar,dijawab_salah,fallback
+v1,test_uts,60,0.869,0.883,46,0,14
+v1,uji_baru,40,0.877,0.875,29,2,9
+v1,sesi_demo_log,21,,0.762,16,1,4
+v2,test_uts,60,0.983,0.983,54,0,6
+v2,uji_baru,40,0.902,0.9,31,3,6
+v2,sesi_demo_log,21,,1.0,21,0,0

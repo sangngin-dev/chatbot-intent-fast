@@ -1,0 +1,8 @@
+id,text,text_clean,intent,group_id,pred,confidence,benar,fallback
+r0011,Apakah ada tempat parkir untuk mahasiswa?,apakah ada tempat parkir untuk mahasiswa,lokasi_fasilitas,g054,beasiswa,0.256,False,True
+r0035,cukup sekian,cukup sekian,sapaan_lainnya,g059,skripsi_ta,0.377,False,True
+r0086,biaya legalisir ijazah ada gak,biaya legalisir ijazah ada tidak,surat_layanan_akademik,g040,biaya_ukt,0.351,False,True
+r0108,Apakah legalisir bisa diwakilkan?,apakah legalisir bisa diwakilkan,surat_layanan_akademik,g040,skripsi_ta,0.181,False,True
+r0232,mau legalisir ijazah buat daftar kerja,mau legalisir ijazah buat daftar kerja,surat_layanan_akademik,g040,kkn_pkl,0.321,False,True
+r0288,area parkir fast,area parkir fast,lokasi_fasilitas,g054,kontak_prodi_dosen,0.429,False,True
+r0354,legalisir ijazah dimana?,legalisir ijazah dimana,surat_layanan_akademik,g040,lokasi_fasilitas,0.442,False,True

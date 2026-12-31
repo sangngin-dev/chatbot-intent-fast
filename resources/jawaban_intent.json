@@ -1,0 +1,14 @@
+{
+  "_catatan": "Templat jawaban per intent. Isi detail (tanggal, nominal, nomor kontak) WAJIB disalin dari informasi resmi fakultas sebelum chatbot dipakai mahasiswa. Chatbot tidak mengarang angka atau tanggal.",
+  "jadwal_akademik": "Jadwal perkuliahan, UTS, UAS, dan libur mengikuti Kalender Akademik UHN I Gusti Bagus Sugriwa. Kalender terbaru dapat dilihat di situs fakultas (fast.uhnsugriwa.ac.id) atau di SIAKAD. Jadwal kelas per mata kuliah tersedia di SIAKAD.",
+  "krs_registrasi": "Pengisian dan perubahan KRS dilakukan melalui SIAKAD sesuai jadwal di Kalender Akademik, lalu disetujui dosen pembimbing akademik. Batas SKS mengikuti IPK semester sebelumnya. Jika tidak bisa login SIAKAD, hubungi bagian akademik fakultas.",
+  "biaya_ukt": "Besaran UKT ditetapkan per mahasiswa sesuai golongan. Informasi tagihan, batas, dan cara pembayaran ada di SIAKAD dan pengumuman resmi. Pengajuan cicilan atau keringanan UKT mengikuti pengumuman universitas; tanyakan ke bagian keuangan.",
+  "beasiswa": "Informasi beasiswa (KIP Kuliah, beasiswa prestasi, dan lainnya) beserta syarat, berkas, dan jadwalnya diumumkan di situs dan media sosial resmi fakultas/universitas. Untuk konsultasi, hubungi bagian kemahasiswaan.",
+  "skripsi_ta": "Pengajuan judul, dosen pembimbing, seminar proposal, sidang, dan cek plagiasi skripsi mengikuti Pedoman Tugas Akhir prodi. Pedoman dan jadwal seminar/sidang dapat diminta ke admin prodi.",
+  "kkn_pkl": "Pendaftaran dan syarat KKN diumumkan oleh LPPM universitas. Pengajuan tempat PKL/magang dan surat pengantarnya diurus melalui prodi. Format laporan mengikuti pedoman KKN/PKL yang berlaku.",
+  "surat_layanan_akademik": "Surat keterangan aktif kuliah, transkrip, cuti akademik, legalisir, KTM, dan surat izin penelitian diurus di bagian akademik fakultas pada jam layanan. Siapkan KTM dan dokumen pendukung.",
+  "kontak_prodi_dosen": "Kontak resmi fakultas tercantum di situs fast.uhnsugriwa.ac.id (email: fast@uhnsugriwa.ac.id). Dosen pembimbing akademik dapat dilihat di SIAKAD. Layanan administrasi buka pada hari dan jam kerja.",
+  "lokasi_fasilitas": "Kampus FAST berada di Jl. Ratna No. 51 Tatasan, Denpasar (dan Jl. Nusantara Kubu, Bangli). Informasi laboratorium, perpustakaan, wifi, ruang kelas, dan parkir dapat ditanyakan ke bagian umum atau admin prodi.",
+  "sapaan_lainnya": "Halo! Saya chatbot informasi layanan FAST. Silakan tanyakan tentang jadwal akademik, KRS, UKT, beasiswa, skripsi, KKN/PKL, surat akademik, kontak prodi, atau lokasi fasilitas.",
+  "_fallback": "Maaf, saya belum yakin memahami pertanyaan Anda. Coba tulis ulang dengan kata kunci yang lebih jelas (mis. 'jadwal UAS', 'cara bayar UKT'), atau hubungi admin prodi secara langsung."
+}

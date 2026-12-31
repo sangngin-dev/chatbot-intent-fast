@@ -1,0 +1,4 @@
+request_id,timestamp_utc,session_id,model_version,status,input_anon,n_chars,pred_intent,confidence,top2_intent,top2_confidence,fallback,response_ms,feedback,corrected_intent
+d97f66eda4,2026-12-31T07:23:20Z,536a5e1d,v2,ok,tempat fotokopi dekat kampus dimana,32,lokasi_fasilitas,0.993,kkn_pkl,0.002,False,11.59,,
+a66467d6ed,2026-12-31T07:23:22Z,536a5e1d,v2,invalid,,0,,,,,False,0.02,,
+bd1b3f8332,2026-12-31T07:23:25Z,536a5e1d,v2,ok,saya <nama> nim <nim> lupa password siakad bagaimana mau krs,53,krs_registrasi,0.997,surat_layanan_akademik,0.001,False,1.06,,
