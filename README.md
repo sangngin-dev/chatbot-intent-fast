@@ -4,7 +4,8 @@ Pipeline NLP offline dan online untuk mengenali maksud (intent) pertanyaan mahas
 Fakultas Sains dan Teknologi UHN I Gusti Bagus Sugriwa Denpasar, lalu menampilkan
 jawaban yang sesuai. Kelanjutan Project UTS (data, preprocessing, split, TF-IDF).
 
-**Penulis:** SANGNGIN (2313231016) · Pemrosesan Bahasa Alami (MKP04) · IF23B
+**Penulis:** SANGNGIN (2313231016) · Pemrosesan Bahasa Alami (MKP04) · IF23B  
+**Repositori:** https://github.com/sangngin-dev/chatbot-intent-fast
 
 | | |
 |---|---|
@@ -16,7 +17,7 @@ jawaban yang sesuai. Kelanjutan Project UTS (data, preprocessing, split, TF-IDF)
 ## 1. Pemasangan
 
 ```bash
-git clone <URL-REPO> chatbot-intent-fast
+git clone https://github.com/sangngin-dev/chatbot-intent-fast.git chatbot-intent-fast
 cd chatbot-intent-fast
 python -m venv .venv
 .venv\Scripts\activate            # Windows   (Mac/Linux: source .venv/bin/activate)
@@ -122,7 +123,7 @@ git push origin --tags
 ## 6. Uji dari folder baru
 
 ```bash
-git clone <URL-REPO> uji && cd uji
+git clone https://github.com/sangngin-dev/chatbot-intent-fast.git uji && cd uji
 pip install -r requirements.txt
 python src/online.py "ukt bisa dicicil gak"   # memuat models/v2, tanpa pelatihan
 ```

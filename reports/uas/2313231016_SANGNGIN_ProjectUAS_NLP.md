@@ -11,7 +11,7 @@
 <tr><td>NIM</td><td>2313231016</td></tr>
 <tr><td>Kelas</td><td>IF23B</td></tr>
 <tr><td>Dosen</td><td>I Made Anom Mahartha Dinata, S.Kom., M.Kom.</td></tr>
-<tr><td>Repositori</td><td>[tautan GitHub]</td></tr>
+<tr><td>Repositori</td><td><a class="url" href="https://github.com/sangngin-dev/chatbot-intent-fast">github.com/sangngin-dev/chatbot-intent-fast</a></td></tr>
 <tr><td>Versi demo</td><td>tag <code>v2.0</code> (model <code>models/v2</code>)</td></tr>
 </table>
 
@@ -120,7 +120,7 @@ Konfigurasi dipilih dengan *StratifiedGroupKFold* 5-fold pada train+val. Satu ke
 
 **Rencana lanjutan.** Pertanyaan asli mahasiswa akan dikumpulkan lewat Google Form sebagai data uji independen. Kalimat dua intent bisa ditangani dengan menampilkan dua kandidat teratas. IndoBERT dapat diuji setelah data bertambah.
 
-**Sumber.** Data disusun sendiri (acuan topik dari situs fakultas, tanpa data pribadi asli). Kode ditulis sendiri dengan scikit-learn (BSD-3), pandas, matplotlib, dan Streamlit; lisensi kode MIT. Model dilatih sendiri tanpa model pretrained. Repositori: [tautan GitHub].
+**Sumber.** Data disusun sendiri (acuan topik dari situs fakultas, tanpa data pribadi asli). Kode ditulis sendiri dengan scikit-learn (BSD-3), pandas, matplotlib, dan Streamlit; lisensi kode MIT. Model dilatih sendiri tanpa model pretrained. Repositori: <a class="url" href="https://github.com/sangngin-dev/chatbot-intent-fast">github.com/sangngin-dev/chatbot-intent-fast</a> (tag `v1.0` dan `v2.0`).
 
 **Bantuan AI dan verifikasinya.** ChatGPT dipakai untuk diskusi judul dan rancangan data. Claude dipakai untuk perencanaan, draf kode, dan draf laporan. Keputusan metodologis ditentukan penulis, yaitu mengganti IndoBERT dengan TF-IDF karakter, memilih konfigurasi dengan group CV, mengunci konfigurasi saat siklus perbaikan, dan menyiapkan data uji baru. Verifikasi dilakukan dengan menjalankan ulang seluruh skrip dari folder baru, mencocokkan setiap angka laporan dengan `models/*/hasil_evaluasi.csv`, `reports/uas/perbandingan_v1_v2.csv`, dan `waktu_respons.json`, memeriksa log tidak memuat data pribadi, serta mencoba aplikasi secara langsung.
 

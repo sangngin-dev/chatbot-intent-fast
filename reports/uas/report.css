@@ -24,3 +24,4 @@ figcaption { font-size: 9pt; font-style: italic; margin-top: 2px; }
 img { max-width: 100%; }
 img.float { float: right; width: 41%; margin: 0 0 6px 12px; border: 1px solid #ccc; }
 .clear { clear: both; }
+a.url { white-space: nowrap; color: #1f4e8c; text-decoration: none; }
